@@ -92,3 +92,33 @@ jobs:
           while IFS= read -r tag; do
             docker push "$tag"
           done <<< "$TAGS"
+
+  smoke:
+    needs: docker
+    runs-on: ubuntu-latest
+    permissions:
+      packages: read
+    env:
+      EXPECTED: ${{ needs.docker.outputs.version }}
+    steps:
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Pull and start
+        run: |
+          ref="$IMAGE:sha-$GITHUB_SHA"
+          docker pull "$ref"
+          docker run -d --name demo -p 127.0.0.1:8000:8000 "$ref"
+      - name: Check health and version
+        run: |
+          set -eo pipefail
+          curl -fsS --retry 6 --retry-delay 2 --retry-all-errors \
+            http://localhost:8000/health | tee health.json
+          jq -e '.status == "ok"' health.json
+          curl -fsS http://localhost:8000/ | tee index.json
+          jq -e --arg ver "$EXPECTED" '.version == $ver' index.json
+      - name: Stop container
+        if: always()
+        run: docker rm -f demo
