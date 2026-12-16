@@ -2,6 +2,15 @@ name: ci
 on:
   push:
     branches: [main]
+    paths-ignore: [".github/workflows/broken.yml", "reports/**", "evidence/**"]
+    tags: ['v*']
+
+concurrency:
+  group: ci-${{ github.sha }}
+  cancel-in-progress: false
+
+env:
+  IMAGE: ghcr.io/helloworldprinted/pipeline-lab
 
 permissions:
   contents: read
@@ -28,26 +37,43 @@ jobs:
       packages: write
     needs: lint-test
     runs-on: ubuntu-latest
-    env:
-      IMAGE: ghcr.io/helloworldprinted/pipeline-lab
+    outputs:
+      version: ${{ steps.version.outputs.version }}
     steps:
       - uses: actions/checkout@v4
+      - name: Application version
+        id: version
+        run: |
+          version=$GITHUB_SHA
+          if [[ "$GITHUB_REF_TYPE" == tag ]]; then
+            version=${GITHUB_REF_NAME#v}
+            [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - uses: docker/metadata-action@v5
+        id: meta
+        with:
+          images: ${{ env.IMAGE }}
+          flavor: latest=false
+          tags: |
+            type=sha,format=long
+            type=semver,pattern={{version}}
+            type=raw,value=latest,enable=${{ github.ref == 'refs/heads/main' }}
       - uses: docker/setup-buildx-action@v3
       - name: Build image
         uses: docker/build-push-action@v6
         with:
           context: app
           load: true
-          build-args: APP_VERSION=${{ github.sha }}
-          tags: |
-            ${{ env.IMAGE }}:${{ github.sha }}
-            ${{ env.IMAGE }}:latest
+          build-args: APP_VERSION=${{ steps.version.outputs.version }}
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
       - name: Scan image with Trivy
         uses: aquasecurity/trivy-action@v0.36.0
         with:
-          image-ref: ${{ env.IMAGE }}:${{ github.sha }}
+          image-ref: ${{ env.IMAGE }}:sha-${{ github.sha }}
           severity: CRITICAL
           scanners: vuln
           exit-code: "1"
@@ -58,6 +84,9 @@ jobs:
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
       - name: Push scanned image
+        env:
+          TAGS: ${{ steps.meta.outputs.tags }}
         run: |
-          docker push "$IMAGE:$GITHUB_SHA"
-          docker push "$IMAGE:latest"
+          while IFS= read -r tag; do
+            docker push "$tag"
+          done <<< "$TAGS"
