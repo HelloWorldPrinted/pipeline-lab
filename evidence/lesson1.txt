@@ -1,0 +1,47 @@
+Login Succeeded
+latest: Pulling from docker/helloworldprinted/pipeline-lab
+6f4c6a66a4a8: Pulling fs layer
+286d8c291daa: Pulling fs layer
+bdc1fb6fa158: Pulling fs layer
+40748add9f4f: Pulling fs layer
+421bd8a73bff: Pulling fs layer
+30cf67d7101c: Pulling fs layer
+e3e428093f5e: Pulling fs layer
+bd84ca89cb11: Pulling fs layer
+bdc1fb6fa158: Download complete
+6f4c6a66a4a8: Download complete
+bd84ca89cb11: Download complete
+286d8c291daa: Download complete
+30cf67d7101c: Download complete
+40748add9f4f: Download complete
+421bd8a73bff: Download complete
+30cf67d7101c: Pull complete
+40748add9f4f: Pull complete
+e3e428093f5e: Download complete
+bdc1fb6fa158: Pull complete
+bd84ca89cb11: Pull complete
+286d8c291daa: Pull complete
+e3e428093f5e: Pull complete
+6f4c6a66a4a8: Pull complete
+421bd8a73bff: Pull complete
+Digest: sha256:ceedd28ec1a925b558c055fd1954bfe49c861889bc4cd9a865cf7258fa74f662
+Status: Downloaded newer image for localhost:8081/docker/helloworldprinted/pipeline-lab:latest
+localhost:8081/docker/helloworldprinted/pipeline-lab:latest
+ Network pipeline-deploy_default Creating
+ Network pipeline-deploy_default Creating
+ Network pipeline-deploy_default Created
+ Network pipeline-deploy_default Created
+ Container demo-app Creating
+ Container demo-app Created
+ Container demo-app Starting
+ Container demo-app Started
+curl: (52) Empty reply from server
+{"status":"ok"}
+{"service":"demo-app","version":"d20a1a67fdd0d47b82748fbf93014eaf7bcdf304"}
+NAME       IMAGE                                                         COMMAND                  SERVICE   CREATED         STATUS        PORTS
+demo-app   localhost:8081/docker/helloworldprinted/pipeline-lab:latest   "python -m flask --a…"   app       2 seconds ago   Up 1 second   127.0.0.1:8080->8000/tcp
+7808746 docs: описание приложения и стенда
+d20a1a6 ci: кеш pip и BuildKit, деплой через docker-ghcr
+70da05b ci: публикация проверенного образа в GHCR по SHA и latest
+4c46a78 fix: обновление базового образа до Python 3.12
+7abda97 ci: проверка образа на критические проблемы

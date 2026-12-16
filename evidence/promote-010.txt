@@ -1,0 +1,188 @@
+0.1.0: Pulling from docker/helloworldprinted/pipeline-lab
+Digest: sha256:47fc399cb3ddc192aec3e9e5f85c1d85f1f1c6b2001c490d96a99060e0c84ddf
+Status: Image is up to date for localhost:8081/docker/helloworldprinted/pipeline-lab:0.1.0
+localhost:8081/docker/helloworldprinted/pipeline-lab:0.1.0
+The push refers to repository [localhost:8081/docker-staging-local/pipeline-lab]
+286d8c291daa: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+e3e428093f5e: Waiting
+286d8c291daa: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+e3e428093f5e: Waiting
+286d8c291daa: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+e3e428093f5e: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+e3e428093f5e: Waiting
+286d8c291daa: Waiting
+286d8c291daa: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+e3e428093f5e: Waiting
+30cf67d7101c: Waiting
+e3e428093f5e: Waiting
+286d8c291daa: Waiting
+40748add9f4f: Waiting
+286d8c291daa: Layer already exists
+40748add9f4f: Layer already exists
+30cf67d7101c: Layer already exists
+e3e428093f5e: Layer already exists
+bdc1fb6fa158: Layer already exists
+bd84ca89cb11: Layer already exists
+421bd8a73bff: Layer already exists
+6f4c6a66a4a8: Layer already exists
+0.1.0: digest: sha256:47fc399cb3ddc192aec3e9e5f85c1d85f1f1c6b2001c490d96a99060e0c84ddf size: 1810
+0.1.0: Pulling from docker-staging-local/pipeline-lab
+Digest: sha256:47fc399cb3ddc192aec3e9e5f85c1d85f1f1c6b2001c490d96a99060e0c84ddf
+Status: Image is up to date for localhost:8081/docker-staging-local/pipeline-lab:0.1.0
+localhost:8081/docker-staging-local/pipeline-lab:0.1.0
+curl: (52) Empty reply from server
+true
+true
+17:54:24 [Info] Promoted image pipeline-lab to: docker-release-local repository.
+17:54:24 [Info] Searching artifacts...
+17:54:24 [Info] Found 10 artifacts.
+[
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__19ca6101f79251a4f2fe91d45ef6128f64352a47d5de9bf497e72ecc4803f747",
+    "props": {
+      "sha256": [
+        "19ca6101f79251a4f2fe91d45ef6128f64352a47d5de9bf497e72ecc4803f747"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861",
+    "props": {
+      "sha256": [
+        "40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233",
+    "props": {
+      "sha256": [
+        "286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__bdc1fb6fa15841cad232a662b7f9c86267a73fb6967600a03cc0e59de30bf480",
+    "props": {
+      "sha256": [
+        "bdc1fb6fa15841cad232a662b7f9c86267a73fb6967600a03cc0e59de30bf480"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__bd84ca89cb112f60b292964bc5179d40f2fbc69e5dee95e140f27957686edd3a",
+    "props": {
+      "sha256": [
+        "bd84ca89cb112f60b292964bc5179d40f2fbc69e5dee95e140f27957686edd3a"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__6f4c6a66a4a8a3c5a5fb3f428614100a00ad02e58dccd586f90607887427e064",
+    "props": {
+      "sha256": [
+        "6f4c6a66a4a8a3c5a5fb3f428614100a00ad02e58dccd586f90607887427e064"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/manifest.json",
+    "props": {
+      "artifactory.content-type": [
+        "application/vnd.oci.image.manifest.v1+json"
+      ],
+      "docker.architecture": [
+        "amd64"
+      ],
+      "docker.config.media.type": [
+        "application/vnd.oci.image.config.v1+json"
+      ],
+      "docker.label.org.opencontainers.image.created": [
+        "2026-12-16T14:53:11.784Z"
+      ],
+      "docker.label.org.opencontainers.image.description": [
+        "Flask, GitHub Actions, Trivy и деплой через JFrog Container Registry"
+      ],
+      "docker.label.org.opencontainers.image.licenses": [
+        ""
+      ],
+      "docker.label.org.opencontainers.image.revision": [
+        "5bcbc06dbf3e19dd554948b1333b69a0d333a066"
+      ],
+      "docker.label.org.opencontainers.image.source": [
+        "https://github.com/HelloWorldPrinted/pipeline-lab"
+      ],
+      "docker.label.org.opencontainers.image.title": [
+        "pipeline-lab"
+      ],
+      "docker.label.org.opencontainers.image.url": [
+        "https://github.com/HelloWorldPrinted/pipeline-lab"
+      ],
+      "docker.label.org.opencontainers.image.version": [
+        "0.1.0"
+      ],
+      "docker.manifest": [
+        "0.1.0"
+      ],
+      "docker.manifest.digest": [
+        "sha256:47fc399cb3ddc192aec3e9e5f85c1d85f1f1c6b2001c490d96a99060e0c84ddf"
+      ],
+      "docker.manifest.type": [
+        "application/vnd.oci.image.manifest.v1+json"
+      ],
+      "docker.os": [
+        "linux"
+      ],
+      "docker.repoName": [
+        "pipeline-lab"
+      ],
+      "oci.artifact.type": [
+        "application/vnd.oci.image.config.v1+json"
+      ],
+      "sha256": [
+        "47fc399cb3ddc192aec3e9e5f85c1d85f1f1c6b2001c490d96a99060e0c84ddf"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__421bd8a73bff13533e9509498bb45c96bfd92f68cfe9720bc52c110481ef8884",
+    "props": {
+      "sha256": [
+        "421bd8a73bff13533e9509498bb45c96bfd92f68cfe9720bc52c110481ef8884"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712",
+    "props": {
+      "sha256": [
+        "e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6",
+    "props": {
+      "sha256": [
+        "30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6"
+      ]
+    }
+  }
+]
+0.1.0: Pulling from docker-release-local/pipeline-lab
+Digest: sha256:47fc399cb3ddc192aec3e9e5f85c1d85f1f1c6b2001c490d96a99060e0c84ddf
+Status: Downloaded newer image for localhost:8081/docker-release-local/pipeline-lab:0.1.0
+localhost:8081/docker-release-local/pipeline-lab:0.1.0
+sha256:47fc399cb3ddc192aec3e9e5f85c1d85f1f1c6b2001c490d96a99060e0c84ddf
+sha256:47fc399cb3ddc192aec3e9e5f85c1d85f1f1c6b2001c490d96a99060e0c84ddf
+sha256:47fc399cb3ddc192aec3e9e5f85c1d85f1f1c6b2001c490d96a99060e0c84ddf

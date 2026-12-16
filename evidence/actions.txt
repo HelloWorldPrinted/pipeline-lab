@@ -1,0 +1,48 @@
+https://github.com/HelloWorldPrinted/pipeline-lab/actions/runs/49823320561
+docker	Scan image with Trivy	2026-12-16T14:45:03.3675164Z Total: 9 (CRITICAL: 9)
+
+https://github.com/HelloWorldPrinted/pipeline-lab/actions/runs/49824391212
+docker	Build image	2026-12-16T14:49:51.6378218Z #7 importing cache manifest from gha:3793206553556562569
+
+https://github.com/HelloWorldPrinted/pipeline-lab/actions/runs/49824723861
+docker	Build image	2026-12-16T14:51:10.8601955Z #8 CACHED
+docker	Build image	2026-12-16T14:51:10.8602370Z #9 CACHED
+docker	Build image	2026-12-16T14:51:10.8602833Z #10 CACHED
+docker	Build image	2026-12-16T14:51:10.8813706Z #11 CACHED
+
+https://github.com/HelloWorldPrinted/pipeline-lab/actions/runs/49824995522
+docker	Scan image with Trivy	2026-12-16T14:53:09.7147084Z Total: 60 (HIGH: 60, CRITICAL: 0)
+
+https://github.com/HelloWorldPrinted/pipeline-lab/actions/runs/49825055546
+docker	Scan image with Trivy	2026-12-16T14:53:02.1598023Z Total: 11 (HIGH: 11, CRITICAL: 0)
+
+https://github.com/HelloWorldPrinted/pipeline-lab/actions/runs/49825299555
+docker	Build image	2026-12-16T14:53:44.2530957Z ERROR: failed to build: invalid tag "ghcr.io/HelloWorldPrinted/DEMO-APP:1430cf54ebe078fca995115db121273f12566b66": repository name must be lowercase
+
+https://github.com/HelloWorldPrinted/pipeline-lab/actions/runs/49825361122
+docker	Push image	2026-12-16T14:54:25.1693890Z #11 ERROR: failed to push ghcr.io/helloworldprinted/pipeline-lab:37778bc382120b8c76a5298f2f6c95dd9c5bf70a: failed to authorize: failed to fetch anonymous token: unexpected status from GET request to https://ghcr.io/token?scope=repository%3Ahelloworldprinted%2Fpipeline-lab%3Apull%2Cpush&service=ghcr.io: 403 Forbidden
+docker	Push image	2026-12-16T14:54:25.2043096Z ERROR: failed to build: failed to solve: failed to fetch anonymous token: unexpected status from GET request to https://ghcr.io/token?scope=repository%3Ahelloworldprinted%2Fpipeline-lab%3Apull%2Cpush&service=ghcr.io: 403 Forbidden
+docker	Push image	2026-12-16T14:54:25.2830963Z ##[error]buildx failed with: ERROR: failed to build: failed to solve: failed to fetch anonymous token: unexpected status from GET request to https://ghcr.io/token?scope=repository%3Ahelloworldprinted%2Fpipeline-lab%3Apull%2Cpush&service=ghcr.io: 403 Forbidden
+
+https://github.com/HelloWorldPrinted/pipeline-lab/actions/runs/49825667345
+smoke	Check health and version	2026-12-16T14:56:40.5503629Z curl: (22) The requested URL returned error: 500
+smoke	Check health and version	2026-12-16T14:56:42.5542614Z curl: (22) The requested URL returned error: 500
+smoke	Check health and version	2026-12-16T14:56:44.5580755Z curl: (22) The requested URL returned error: 500
+smoke	Check health and version	2026-12-16T14:56:46.5608524Z curl: (22) The requested URL returned error: 500
+smoke	Check health and version	2026-12-16T14:56:48.5648744Z curl: (22) The requested URL returned error: 500
+smoke	Check health and version	2026-12-16T14:56:50.5683149Z curl: (22) The requested URL returned error: 500
+
+https://github.com/HelloWorldPrinted/pipeline-lab/actions/runs/49826109046
+smoke	Check health and version	2026-12-16T14:58:45.1340605Z {"status":"ok"}
+
+https://github.com/HelloWorldPrinted/pipeline-lab/actions/runs/49826512111
+smoke	Check health and version	2026-12-16T15:00:32.0467546Z {"channel":"release","service":"demo-app","version":"0.2.0"}
+
+https://github.com/HelloWorldPrinted/pipeline-lab/actions/runs/49827007240
+smoke	Check health and version	2026-12-16T15:02:38.3020893Z {"channel":"release","service":"demo-app","version":"1.0.0"}
+
+https://github.com/HelloWorldPrinted/pipeline-lab/actions/runs/49827461380
+smoke	Check health and version	2026-12-16T15:04:51.0200195Z {"channel":"release","service":"demo-app","version":"1.0.1"}
+
+https://github.com/HelloWorldPrinted/pipeline-lab/actions/runs/49827950617
+smoke	Check health and version	2026-12-16T15:06:38.4966554Z {"channel":"release","service":"demo-app","version":"6c34406973dfd26a2451e8845573108f8bfafc27"}

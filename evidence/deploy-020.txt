@@ -1,0 +1,12 @@
+Image localhost:8081/docker-release-local/pipeline-lab:0.2.0 Pulling
+ Image localhost:8081/docker-release-local/pipeline-lab:0.2.0 Pulled
+ Container demo-app Recreate
+ Container demo-app Recreated
+ Container demo-app Starting
+ Container demo-app Started
+ Container demo-app Waiting
+ Container demo-app Healthy
+{"status":"ok"}
+{"channel":"release","service":"demo-app","version":"0.2.0"}
+NAME       IMAGE                                                    COMMAND                  SERVICE   CREATED         STATUS                   PORTS
+demo-app   localhost:8081/docker-release-local/pipeline-lab:0.2.0   "python -m flask --a…"   app       5 seconds ago   Up 2 seconds (healthy)   127.0.0.1:8080->8000/tcp

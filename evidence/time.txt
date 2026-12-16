@@ -1,0 +1,5 @@
+release 0.2.0 elapsed=124s
+rollback 0.1.0 elapsed=6s
+release 1.0.0 elapsed=121s
+rollback 1.0.0 elapsed=7s
+restore 1.0.1 elapsed=7s

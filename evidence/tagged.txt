@@ -1,0 +1,38 @@
+0.1.0: Pulling from docker/helloworldprinted/pipeline-lab
+6f4c6a66a4a8: Pulling fs layer
+bd84ca89cb11: Pulling fs layer
+421bd8a73bff: Pulling fs layer
+286d8c291daa: Pulling fs layer
+40748add9f4f: Pulling fs layer
+30cf67d7101c: Pulling fs layer
+e3e428093f5e: Pulling fs layer
+bdc1fb6fa158: Pulling fs layer
+bd84ca89cb11: Already exists
+bdc1fb6fa158: Already exists
+6f4c6a66a4a8: Already exists
+421bd8a73bff: Already exists
+286d8c291daa: Already exists
+40748add9f4f: Already exists
+30cf67d7101c: Already exists
+e3e428093f5e: Already exists
+bd84ca89cb11: Pull complete
+bdc1fb6fa158: Pull complete
+6f4c6a66a4a8: Pull complete
+421bd8a73bff: Pull complete
+286d8c291daa: Pull complete
+40748add9f4f: Pull complete
+30cf67d7101c: Pull complete
+e3e428093f5e: Pull complete
+Digest: sha256:47fc399cb3ddc192aec3e9e5f85c1d85f1f1c6b2001c490d96a99060e0c84ddf
+Status: Downloaded newer image for localhost:8081/docker/helloworldprinted/pipeline-lab:0.1.0
+localhost:8081/docker/helloworldprinted/pipeline-lab:0.1.0
+ Container demo-app Recreate
+ Container demo-app Recreated
+ Container demo-app Starting
+ Container demo-app Started
+curl: (52) Empty reply from server
+{"status":"ok"}
+{"service":"demo-app","version":"0.1.0"}
+true
+NAME       IMAGE                                                        COMMAND                  SERVICE   CREATED         STATUS        PORTS
+demo-app   localhost:8081/docker/helloworldprinted/pipeline-lab:0.1.0   "python -m flask --a…"   app       4 seconds ago   Up 1 second   127.0.0.1:8080->8000/tcp

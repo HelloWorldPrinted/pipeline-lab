@@ -1,0 +1,12 @@
+ruff check app
+pytest app/tests -v
+All checks passed!
+app/tests/test_app.py::test_index_returns_200 PASSED                     [ 33%]
+app/tests/test_app.py::test_index_contains_version PASSED                [ 66%]
+app/tests/test_app.py::test_health_is_ok PASSED                          [100%]
+============================== 3 passed in 0.43s ===============================
+
+curl -fsS localhost:8000/
+curl -fsS localhost:8000/health
+{"service":"demo-app","version":"dev"}
+{"status":"ok"}
